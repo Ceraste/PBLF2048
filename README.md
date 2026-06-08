@@ -38,5 +38,3 @@
 1. 用 Visual Studio 打开 `PBLF2048.sln`。
 2. 选择 `Release|x86` 或 `Release|x64`。
 3. 编译后可执行文件会输出到 `PBLF2048/build/` 下。
-
-GitHub 仓库首页只会自动渲染根目录的 `README.md`，所以这里作为默认入口页，详细中英文说明分别放在上面的文档中。
