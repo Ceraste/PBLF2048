@@ -1,40 +1,42 @@
 # PBLF2048
 
-A small Windows desktop 2048 game project written in C++ with EasyX.
+一个使用 C++ 与 EasyX 编写的 Windows 桌面版 2048 小游戏项目。
 
-[中文说明](E:/Users/PBLF2048/README_CN.md)
+## 文档导航
 
-## Repository Layout
+- [中文详细说明](./README_CN.md)
+- [English README](./README_EN.md)
+- [项目目录说明](./PBLF2048/README.md)
+
+## 项目亮点
+
+- 支持 `4x4` 和 `5x5` 两种棋盘模式
+- 支持键盘操作与鼠标点击按钮交互
+- 包含分数、最高分、步数、暂停状态与历史记录显示
+- 提供 Visual Studio 工程文件与 Makefile
+
+## 仓库结构
 
 ```text
 .
 +-- PBLF2048.sln
 +-- README.md
 +-- README_CN.md
++-- README_EN.md
 +-- .gitignore
 `-- PBLF2048/
     +-- assets/
-    |   `-- images/
-    +-- build/
     +-- include/
     +-- src/
     +-- Makefile
     +-- PBLF2048.vcxproj
-    +-- PBLF2048.vcxproj.filters
     `-- README.md
 ```
 
-## Project Highlights
+## 构建方式
 
-- 4x4 and 5x5 game modes
-- Keyboard input and mouse button interaction
-- Score, best score, move counter, pause state, and record history
-- Visual Studio solution and project files included
+1. 用 Visual Studio 打开 `PBLF2048.sln`。
+2. 选择 `Release|x86` 或 `Release|x64`。
+3. 编译后可执行文件会输出到 `PBLF2048/build/` 下。
 
-## Build
-
-1. Open `PBLF2048.sln` in Visual Studio.
-2. Build `Release|x86` or `Release|x64`.
-3. The executable is generated under `PBLF2048/build/`.
-
-More project-specific details are documented in [PBLF2048/README.md](E:/Users/PBLF2048/PBLF2048/README.md).
+GitHub 仓库首页只会自动渲染根目录的 `README.md`，所以这里作为默认入口页，详细中英文说明分别放在上面的文档中。
