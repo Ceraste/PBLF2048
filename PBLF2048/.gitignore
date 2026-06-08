@@ -1,0 +1,17 @@
+.vs/
+build/
+*.obj
+*.exe
+*.pdb
+*.lib
+*.ipdb
+*.iobj
+*.recipe
+*.tlog
+*.lastbuildstate
+*.suo
+*.db
+*.VC.db
+*.vsidx
+*.FileListAbsolute.txt
+*.user
